@@ -5,6 +5,21 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 - IPL：全称initial program loader。启动扇区只有512字节，放不下一个完整的操作系统，所以需要将加载程序放到boot sector中
 - 第一个扇区作为启动扇区的标志是512字节的最后两个字节(511和512)必须是0x55 0xAA
 
+
+MOV AL, BYTE [SI]可以省略BYTE
+
+ADD加法指令:ADD DI, 1
+>> SI = SI + 1
+
+CMP比较指令(compare)
+JE条件跳转指令(jump if equal)
+CMP AL, 0
+JE fin  // fin是一个标号，表示的含义是finish
+>> if(AL == 0) {goto fin;}
+
+INT中断指令(interrupt)
+
+
 # CPU的寄存器
 16位CPU（16位数据宽度的）
 
@@ -66,4 +81,4 @@ DI（Destination Index)
 
 
 
-# BIOS简介(basic I\O)
+# BIOS简介(basic I\O system)
