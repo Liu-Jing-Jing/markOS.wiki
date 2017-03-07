@@ -9,14 +9,14 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 MOV AL, BYTE [SI]可以省略BYTE
 
 ADD加法指令:
->  ADD DI, 1相当于C语言以下语句
->> SI = SI + 1
+>  ADD DI, 1
+>> 相当于C语言语句SI = SI + 1
 
 CMP比较指令(compare)
 JE条件跳转指令(jump if equal)
->  CMP AL, 0相当于C语言以下语句
+>  CMP AL, 0
 >  JE fin  // fin是一个标号，表示的含义是finish
->> if(AL == 0) {goto fin;}
+>> 相当于C语言语句if(AL == 0) {goto fin;}
 
 INT中断指令(interrupt)
 
