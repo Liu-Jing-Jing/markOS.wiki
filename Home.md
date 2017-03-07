@@ -7,6 +7,7 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 
 # CPU的寄存器
 16位CPU（16位数据宽度的）
+
 AH&AL＝AX(accumulator)
 >累加寄存器,常用于运算;在乘除等指令中指定用来存放操作数,另外,所有的I/O指令都使用这一寄存器与外界设备传送数据.
 
@@ -16,15 +17,21 @@ CH&CL＝CX(count)
 DH&DL＝DX(data)
 >数据寄存器,常用于数据传递.
 
-- 他们的特点是,这4个16位的寄存器可以分为高8位:AH,BH,CH,DH.以及低八位：AL,BL,CL,DL.这2组8位寄存器可以分别寻址,并单独使用.
-另一组是指针寄存器和变址寄存器,包括：
-SP（Stack Pointer）：堆栈指针,与SS配合使用,可指向目前的堆栈位置；
-BP（Base Pointer）：基址指针寄存器,可用作SS的一个相对基址位置；
-SI（Source Index）：源变址寄存器可用来存放相对于DS段之源变址指针；
-DI（Destination Index）：目的变址寄存器,可用来存放相对于 ES 段之目的变址指针.
+BH&BL＝BX(base)：基址寄存器,常用于地址索引；
 
-32位CPU所含有的寄存器有：
-4个数据寄存器(EAX、EBX、ECX和EDX)
-2个变址和指针寄存器(ESI和EDI) 2个指针寄存器(ESP和EBP)
-6个段寄存器(ES、CS、SS、DS、FS和GS)
-1个指令指针寄存器(EIP) 1个标志寄存器(EFlags)
+## 他们的特点是,这4个16位的寄存器可以分为高8位:AH,BH,CH,DH.以及低八位：AL,BL,CL,DL.这2组8位寄存器可以分别寻址,并单独使用.
+另一组是指针寄存器和变址寄存器,包括：
+SP（Stack Pointer）
+>堆栈指针,与SS配合使用,可指向目前的堆栈位置；
+BP（Base Pointer）
+>基址指针寄存器,可用作SS的一个相对基址位置；
+SI（Source Index）
+>源变址寄存器可用来存放相对于DS段之源变址指针；
+DI（Destination Index)
+>目的变址寄存器,可用来存放相对于 ES 段之目的变址指针.
+
+`> > 32位CPU所含有的寄存器有：`
+`> > 4个数据寄存器(EAX、EBX、ECX和EDX)`
+`> > 2个变址和指针寄存器(ESI和EDI) 2个指针寄存器(ESP和EBP)`
+`> > 6个段寄存器(ES、CS、SS、DS、FS和GS)`
+`> > 1个指令指针寄存器(EIP) 1个标志寄存器(EFlags)`
