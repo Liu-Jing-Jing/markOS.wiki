@@ -34,7 +34,8 @@ SI（Source Index）
 DI（Destination Index)
 >目的变址寄存器,可用来存放相对于 ES 段之目的变址指针.
 ***
-      - 32位CPU所含有的寄存器有：
+
+-     32位CPU所含有的寄存器有：
 
 >     4个数据寄存器(EAX、EBX、ECX和EDX)
 
