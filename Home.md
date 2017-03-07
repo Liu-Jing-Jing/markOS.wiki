@@ -50,7 +50,7 @@ DI（Destination Index)
 >     FS(Extra Segment Register)
 >     附加段寄存器，其值为附加数据段的段值；
     
-      GS(Extra Segment Register)
+>     GS(Extra Segment Register)
 >     附加段寄存器，其值为附加数据段的段值。
 
 ***
@@ -63,6 +63,7 @@ DI（Destination Index)
     6个段寄存器(ES、CS、SS、DS、FS和GS)
 
     1个指令指针寄存器(EIP) 1个标志寄存器(EFlags)
+
 
 
 # BIOS简介(basic I\O)
