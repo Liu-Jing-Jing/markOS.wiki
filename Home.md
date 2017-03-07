@@ -35,17 +35,17 @@ DI（Destination Index)
 >目的变址寄存器,可用来存放相对于 ES 段之目的变址指针.
 
       CPU内部的段寄存器：
+>     ES(Extra Segment Register)
+>     附加段寄存器，其值为附加数据段的段值；
+
 >     CS(Code Segment Register)
 >     代码段寄存器其值为代码段的段值；
     
->     DS(Data Segment Register)
->     数据段寄存器，其值为数据段的段值；
-    
->     ES(Extra Segment Register)
->     附加段寄存器，其值为附加数据段的段值；
-    
 >     SS(Stack Segment Register)
 >     堆栈段寄存器，其值为堆栈段的段值；
+    
+>     DS(Data Segment Register)
+>     数据段寄存器，其值为数据段的段值；    
 
 >     FS(Extra Segment Register)
 >     附加段寄存器，其值为附加数据段的段值；
