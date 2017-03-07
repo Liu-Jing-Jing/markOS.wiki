@@ -27,15 +27,18 @@ BH&BL＝BX(base)：基址寄存器,常用于地址索引；
 
 SP（Stack Pointer）
 >堆栈指针,与SS配合使用,可指向目前的堆栈位置；
+
 BP（Base Pointer）
 >基址指针寄存器,可用作SS的一个相对基址位置；
+
 SI（Source Index）
 >源变址寄存器可用来存放相对于DS段之源变址指针；
+
 DI（Destination Index)
 >目的变址寄存器,可用来存放相对于 ES 段之目的变址指针.
 
-`> > 32位CPU所含有的寄存器有：`
-`> > 4个数据寄存器(EAX、EBX、ECX和EDX)`
-`> > 2个变址和指针寄存器(ESI和EDI) 2个指针寄存器(ESP和EBP)`
-`> > 6个段寄存器(ES、CS、SS、DS、FS和GS)`
-`> > 1个指令指针寄存器(EIP) 1个标志寄存器(EFlags)`
+`32位CPU所含有的寄存器有：`
+`4个数据寄存器(EAX、EBX、ECX和EDX)`
+`2个变址和指针寄存器(ESI和EDI) 2个指针寄存器(ESP和EBP)`
+`6个段寄存器(ES、CS、SS、DS、FS和GS)`
+`1个指令指针寄存器(EIP) 1个标志寄存器(EFlags)`
