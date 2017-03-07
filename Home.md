@@ -34,32 +34,35 @@ SI（Source Index）
 DI（Destination Index)
 >目的变址寄存器,可用来存放相对于 ES 段之目的变址指针.
 
-    CPU内部的段寄存器：
-    CS(Code Segment Register)
-    >代码段寄存器其值为代码段的段值；
+      CPU内部的段寄存器：
+      CS(Code Segment Register)
+>     代码段寄存器其值为代码段的段值；
     
-    DS(Data Segment Register)
-    >数据段寄存器，其值为数据段的段值；
+      DS(Data Segment Register)
+>     数据段寄存器，其值为数据段的段值；
     
-    ES——附加段寄存器(Extra Segment Register)，其值为附加数据段的段值；
+      ES(Extra Segment Register)
+>     附加段寄存器，其值为附加数据段的段值；
     
-    SS——堆栈段寄存器(Stack Segment Register)，其值为堆栈段的段值；
+      SS(Stack Segment Register)
+>     堆栈段寄存器，其值为堆栈段的段值；
 
-    FS——附加段寄存器(Extra Segment Register)，其值为附加数据段的段值；
+      FS(Extra Segment Register)
+>     附加段寄存器，其值为附加数据段的段值；
     
-    GS——附加段寄存器(Extra Segment Register)，其值为附加数据段的段值。
+      GS(Extra Segment Register)
+>     附加段寄存器，其值为附加数据段的段值。
 
 ***
-      32位CPU所含有的寄存器有：
+    32位CPU所含有的寄存器有：
 
->     4个数据寄存器(EAX、EBX、ECX和EDX)
+    4个数据寄存器(EAX、EBX、ECX和EDX)
 
->     2个变址和指针寄存器(ESI和EDI) 2个指针寄存器(ESP和EBP)
+    2个变址和指针寄存器(ESI和EDI) 2个指针寄存器(ESP和EBP)
 
->     6个段寄存器(ES、CS、SS、DS、FS和GS)
+    6个段寄存器(ES、CS、SS、DS、FS和GS)
 
->     1个指令指针寄存器(EIP) 1个标志寄存器(EFlags)
-
+    1个指令指针寄存器(EIP) 1个标志寄存器(EFlags)
 
 
 # BIOS简介(basic I\O)
