@@ -38,7 +38,11 @@ DI（Destination Index)
 >目的变址寄存器,可用来存放相对于 ES 段之目的变址指针.
 
 `32位CPU所含有的寄存器有：`
+
 `4个数据寄存器(EAX、EBX、ECX和EDX)`
+
 `2个变址和指针寄存器(ESI和EDI) 2个指针寄存器(ESP和EBP)`
+
 `6个段寄存器(ES、CS、SS、DS、FS和GS)`
+
 `1个指令指针寄存器(EIP) 1个标志寄存器(EFlags)`
