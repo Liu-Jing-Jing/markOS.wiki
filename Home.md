@@ -7,6 +7,7 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 
 - [ipl.asm代码](https://github.com/Liu-Jing-Jing/markOS/blob/master/helloOS.asm)
 >> entry:
+
 >> MOV		AX,0			; 初始化寄存器
 
 >> MOV		SS,AX
