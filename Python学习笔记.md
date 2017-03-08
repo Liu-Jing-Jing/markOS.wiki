@@ -2,5 +2,15 @@
 - SSH连接Windows下的Linux虚拟机
 - SecureCRT工具
 - iPython的安装，支持tab的自动补齐。安装命令[sudo apt-get install ipython]()
-
 - 3.4中中print要加括号调用。2.7可以直接使用print "hello"
+
+
+# Python的文件类型
+1.py源文件通过 Python解释器转换为字节码文件
+2.Python解释器继续处理字节码文件 转为计算机能够处理的 二进制文件
+3.载入内存中的二进制文件，然后执行
+4.打印运行结果到屏幕上
+
+# 字节码文件
+- pyc
+- pyo
