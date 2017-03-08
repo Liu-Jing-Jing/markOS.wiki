@@ -4,7 +4,7 @@
 - iPython的安装，支持tab的自动补齐。安装命令[sudo apt-get install ipython]()
 - 3.4中中print要加括号调用。2.7可以直接使用print "hello"
 
-- Eclipse中配置开发环境。使用install new software菜单安装[PyDev](pydev.org/updates)
+- Eclipse中配置开发环境。使用install new software菜单安装[PyDev](www.pydev.org/updates)
 
 # Python的文件类型
 1.py源文件通过 Python解释器转换为字节码文件
