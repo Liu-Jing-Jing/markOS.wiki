@@ -5,7 +5,7 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 - IPL：全称initial program loader。启动扇区只有512字节，放不下一个完整的操作系统，所以需要将加载程序放到boot sector中
 - 第一个扇区作为启动扇区的标志是512字节的最后两个字节(511和512)必须是0x55 0xAA
 
-[ipl.asm代码()]
+[ipl.asm代码(https://github.com/Liu-Jing-Jing/markOS/blob/master/helloOS.asm)]
 > entry:
 > 		MOV		AX,0			; 初始化寄存器
 
