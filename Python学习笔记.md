@@ -15,5 +15,5 @@
 ```
 命令: python -m py_compile hello.py
 ```
-- pyc
+- pyc文件（对比py源文件，提高程序的加载速度）
 - pyo
