@@ -9,7 +9,7 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 MOV AL, BYTE [SI]可以省略BYTE
 
 ADD加法指令:
->  ADD DI, 1
+>  ADD SI, 1
 
 > 相当于C语言语句SI = SI + 1
 
