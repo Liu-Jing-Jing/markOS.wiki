@@ -6,7 +6,7 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 - 第一个扇区作为启动扇区的标志是512字节的最后两个字节(511和512)必须是0x55 0xAA
 
 - [ipl.asm代码](https://github.com/Liu-Jing-Jing/markOS/blob/master/helloOS.asm)
-> entry:
+>>              entry:
 > 		MOV		AX,0			; 初始化寄存器
 
 > 		MOV		SS,AX
