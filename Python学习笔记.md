@@ -14,6 +14,7 @@
 # 字节码文件
 ```
 命令: python -m py_compile hello.py
+命令: python -O -m py_compile hello.py
 ```
-- pyc文件（对比py源文件，提高程序的加载速度）
-- pyo
+- pyc文件（对比py源文件，提高程序的加载速度。运行效率是相同的，没有变化）
+- pyo文件（是优化编译的pyc文件）
