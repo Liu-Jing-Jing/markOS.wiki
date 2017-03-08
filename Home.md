@@ -19,6 +19,7 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 
 >> MOV		ES,AX
 
+
 >> MOV		SI,msg
 
 
@@ -39,6 +40,8 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 >> INT		0x10			;
 
 >> JMP		putloop
+
+
 
 >> fin:
 
