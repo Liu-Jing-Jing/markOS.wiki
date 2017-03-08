@@ -7,42 +7,43 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 
 - [ipl.asm代码](https://github.com/Liu-Jing-Jing/markOS/blob/master/helloOS.asm)
 >>              entry:
-> 		MOV		AX,0			; 初始化寄存器
+>> 		MOV		AX,0			; 初始化寄存器
 
-> 		MOV		SS,AX
+>>		MOV		SS,AX
 
-> 		MOV		SP,0x7c00
+>> 		MOV		SP,0x7c00
 
-> 		MOV		DS,AX
+>> 		MOV		DS,AX
 
-> 		MOV		ES,AX
+>> 		MOV		ES,AX
 
 > 		MOV		SI,msg
 
 
-> putloop:
+>> putloop:
 
-> 		MOV		AL,[SI]
+>> 		MOV		AL,[SI]
 
-> 		ADD		SI,1			;
+>> 		ADD		SI,1			;
 
-> 		CMP		AL,0
+>> 		CMP		AL,0
 
-> 		JE		fin
+>> 		JE		fin
 
-> 		MOV		AH,0x0e			;
+>> 		MOV		AH,0x0e			;
 
-> 		MOV		BX,15			;
+>> 		MOV		BX,15			;
 
-> 		INT		0x10			;
-> 		JMP		putloop
+>> 		INT		0x10			;
+
+>> 		JMP		putloop
 
 
-> fin:
+>>              fin:
 
-> 		HLT					; CPU休眠的指令
+>> 		HLT					; CPU休眠的指令
 
-> 		JMP		fin			; 无限循环, 所以字符串才能显示在屏幕上
+>> 		JMP		fin			; 无限循环, 所以字符串才能显示在屏幕上
 
 
 MOV AL, BYTE [SI]可以省略BYTE
