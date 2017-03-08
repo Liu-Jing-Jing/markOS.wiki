@@ -12,5 +12,8 @@
 4.打印运行结果到屏幕上
 
 # 字节码文件
+```
+命令: python -m py_compile hello.py
+```
 - pyc
 - pyo
