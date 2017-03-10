@@ -50,7 +50,7 @@ Welcome to the markOS wiki! 在这儿记录OS的学习笔记
 >> JMP		fin			; 无限循环, 所以字符串才能显示在屏幕上
 
 
-MOV AL, BYTE [SI]可以省略BYTE
+MOV AL, BYTE [SI]可以省略BYTE，因为AL寄存器是低位单字节的
 
 ADD加法指令:
 >  ADD SI, 1
