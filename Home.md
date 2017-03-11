@@ -145,7 +145,7 @@ MOV SI, msg
 
 putloop:
 MOV		AL,[SI]
-ADD		SI,1			;
+ADD		SI,1    ; 继续下一个字符
 CMP		AL,0
 JE		fin
 MOV		AH,0x0e ;显示一个字
@@ -157,3 +157,14 @@ fin:
 HLT ; CPU休眠的指令
 JMP fin
 ```
+
+关键命令，控制显卡
+>INT		0x10	;调用显卡BIOS函数, 控制显卡
+
+## 切换画面模式
+```
+MOV		AL,0x13	;VGA 8位显示模式.代表320*200 8bit色彩模式
+MOV		AH,0x00 ;设置AH=0x00后，调用显卡BIOS函数。切换显示模式
+INT		0x10    ;配置好之后。调用这个显卡BIOS函数。开始控制
+```
+
