@@ -206,6 +206,8 @@ INT		0x10    ;配置好之后。调用这个显卡BIOS函数。开始控制
 - 对象就是数据结构（比如结构体套结构体）
 - 操作显卡就是操作数据结构--也就是函数
 http://wiki.osdev.org/BIOS 页面：可以理解INT的含义
+
+
 > To an extent, the BIOS functions are organized by interrupt number:
 > INT 0x10 = Video display functions (including VESA/VBE)
 > INT 0x13 = mass storage (disk, floppy) access
