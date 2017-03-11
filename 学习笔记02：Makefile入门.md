@@ -8,6 +8,7 @@ make -r helloos.img，因为make.exe自动检测到已经生成了，而且，he
 > default: /make.exe img
 
 > [Makefile文件内容](https://github.com/Liu-Jing-Jing/markOS/blob/master/Makefile)
+
 总结：Makefile的优点：代替bat批处理文件
 - 当要生成xx.bin文件时，make会自动寻找xx.nas和Makefile是否存在。再根据规则生成对应文件
 - Makefile会根据依赖规则，按顺序自动生成依赖的中间文件，比如nas生成bin然后生成img。这都是自动进行的，比bat批处理省事
