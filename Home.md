@@ -177,4 +177,5 @@ INT		0x10    ;配置好之后。调用这个显卡BIOS函数。开始控制
 - 最后把以上汇编命令利用编译器编译成obj文件，然后和C语言生成的obj文件链接到一起
 - 在C语言中可以利用指针指向显存的地址。来修改其内容。
 
-[参考内存分布图](https://raw.githubusercontent.com/Liu-Jing-Jing/markOS/master/old%20files/map.png)
+
+![参考内存分布图](https://raw.githubusercontent.com/Liu-Jing-Jing/markOS/master/old%20files/map.png)
