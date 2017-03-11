@@ -199,3 +199,10 @@ INT		0x10    ;配置好之后。调用这个显卡BIOS函数。开始控制
 ```
 ![参考内存分布图](https://raw.githubusercontent.com/Liu-Jing-Jing/markOS/master/old%20files/map.png)
 ![](https://raw.githubusercontent.com/Liu-Jing-Jing/markOS/master/old%20files/map2.png)
+
+## 操作显卡（函数放在BIOS服务集里面也就是函数集合）
+
+- 本质上和操作其他硬件设备是一样的--显卡就是一个对象
+- 对象就是数据结构（比如结构体套结构体）
+- 操作显卡就是操作数据结构--也就是函数
+http://wiki.osdev.org/BIOS 页面：可以理解INT的含义啊。
