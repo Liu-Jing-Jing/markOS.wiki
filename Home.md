@@ -136,11 +136,24 @@ DI（Destination Index)
 
 ```
 举例：显示一个字符
+; 将要显示的信息hello, world
+msg:
+DB 0x0a, 0x0a
+DB "hello, world"
+
 MOV SI, msg
-MOV AL,[SI]
-ADD SI,1
-		
-MOV AH,0x0e;显示一个字
-MOV BX,15;设置字符的颜色
-INT 0x10;调用显卡BIOS函数, 控制显卡
+
+putloop:
+MOV		AL,[SI]
+ADD		SI,1			;
+CMP		AL,0
+JE		fin
+MOV		AH,0x0e ;显示一个字
+MOV		BX,15   ;设置字符的颜色
+INT		0x10	;调用显卡BIOS函数, 控制显卡
+JMP		putloop
+	
+fin:
+HLT ; CPU休眠的指令
+JMP fin
 ```
