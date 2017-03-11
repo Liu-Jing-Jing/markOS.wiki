@@ -130,3 +130,17 @@ DI（Destination Index)
 
 
 # BIOS简介(basic I\O system)
+- BIOS在出厂时就组装在电脑里的ROM单元，包含很多常用的程序
+- 最新的BIOS的功能非常多，比如设置图像。利用INT指令可以调用BIOS内的函数
+- INT 0x10 就是调用BIOS的第十六号函数，它的功能是控制显卡
+
+```
+举例：显示一个字符
+MOV SI, msg
+MOV AL,[SI]
+ADD SI,1
+		
+MOV AH,0x0e;显示一个字
+MOV BX,15;设置字符的颜色
+INT 0x10;调用显卡BIOS函数, 控制显卡
+```
