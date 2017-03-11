@@ -169,14 +169,14 @@ INT		0x10    ;配置好之后。调用这个显卡BIOS函数。开始控制
 ; 进入32位模式
 ```
 
-## 绘图过程
-- 用GCC将C语言文件编译成gas式的汇编语言
-- 然后再生成asm文件和obj目标文件。
+## C语言源码的编译和汇编的链接过程
+- GCC编译器将C语言文件编译成gas式的汇编语言
+- 然后再通过编译器生成asm文件和obj目标文件。
 - 只能用汇编命令对BIOS的显卡设置，而C语言不能设置。所以obj文件头部必须使用汇编语言
+- 最后把上述汇编命令利用nasm编译器编译成obj文件，然后和C语言生成的obj文件链接到一起
 - 保存显卡的显示信息在内存中。如这个repo代码[保存在地址0x0ff0-0ffa中](https://github.com/Liu-Jing-Jing/markOS/blob/master/asmhead.asm)
-- 最后把以上汇编命令利用编译器编译成obj文件，然后和C语言生成的obj文件链接到一起
-- 在C语言中可以利用指针指向显存的地址。来修改其内容。
-- int i = 0xa0000; char * p = i; *p = 颜色代码(显存的开始地址由下图可知)
+- 另外在C语言中可以利用指针指向显存的地址。来修改其内容。
+- int i = 0xa0000; char * p = i; *p = 颜色代码(显存的起始地址由下图可知)
 
 ![参考内存分布图](https://raw.githubusercontent.com/Liu-Jing-Jing/markOS/master/old%20files/map.png)
 ![](https://raw.githubusercontent.com/Liu-Jing-Jing/markOS/master/old%20files/map2.png)
