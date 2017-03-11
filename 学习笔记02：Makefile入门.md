@@ -7,13 +7,20 @@ make -r helloos.img，因为make.exe自动检测到已经生成了，而且，he
 增加make命令的默认动作，当执行不带参数的make时，就相当于执行"make img"命令
 > default: /make.exe img
 
-代替bat批处理文件
+> [Makefile文件内容](https://github.com/Liu-Jing-Jing/markOS/blob/master/Makefile)
+总结：Makefile的优点：代替bat批处理文件
+- 当要生成xx.bin文件时，make会自动寻找xx.nas和Makefile是否存在。再根据规则生成对应文件
+- Makefile会根据依赖规则，按顺序自动生成依赖的中间文件，比如nas生成bin然后生成img。这都是自动进行的，比bat批处理省事
+- 如果你重复执行make xxx.bin, 它会去查找是否存在bin文件。然后会提示你已经存在，不会重复生成。
+- 修改了依赖文件的话，makefile会判断文件的更新日期。再回头将依赖文件都生成一遍也不需要你做删除操作
+- 但是如果删除，它就会再按规则生成需要的文件，非常听话和智能。:)
+- make.exe是GNU开源组织的软件。😄
+
 
 ## C与汇编的混用
 
-主要参考：《深度探索嵌入式操作系统》 5.4节
-
-   
+> 主要参考：《深度探索嵌入式操作系统》 5.4节
+  
 
 为什么要嵌入汇编语言？
 
