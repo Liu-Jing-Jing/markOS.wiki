@@ -172,8 +172,9 @@ INT		0x10    ;配置好之后。调用这个显卡BIOS函数。开始控制
 ## 绘图过程
 - 用GCC将C语言文件编译成gas式的汇编语言
 - 然后再生成asm文件和obj目标文件。
-- BIOS的一些设置只能用汇编的命令，而C语言不能设置。
+- 只能用汇编命令对BIOS的显卡设置，而C语言不能设置。所以obj文件头部必须使用汇编语言
 - 保存显卡的显示信息在内存中。如这个repo代码[保存在地址0x0ff0-0ffa中](https://github.com/Liu-Jing-Jing/markOS/blob/master/asmhead.asm)
 - 最后把以上汇编命令利用编译器编译成obj文件，然后和C语言生成的obj文件链接到一起
 - 在C语言中可以利用指针指向显存的地址。来修改其内容。
 
+[参考内存分布图](https://raw.githubusercontent.com/Liu-Jing-Jing/markOS/master/old%20files/map.png)
