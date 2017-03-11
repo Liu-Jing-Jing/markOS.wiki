@@ -179,3 +179,4 @@ INT		0x10    ;配置好之后。调用这个显卡BIOS函数。开始控制
 - int i = 0xa0000; char * p = i; *p = 颜色代码(显存的开始地址由下图可知)
 
 ![参考内存分布图](https://raw.githubusercontent.com/Liu-Jing-Jing/markOS/master/old%20files/map.png)
+![](https://raw.githubusercontent.com/Liu-Jing-Jing/markOS/master/old%20files/map2.png)
