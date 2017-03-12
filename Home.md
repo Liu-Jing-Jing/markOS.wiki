@@ -199,7 +199,8 @@ http://wiki.osdev.org/BIOS 页面：可以理解INT的含义
 - GCC编译器将C语言文件编译成gas式的汇编语言
 - 然后再通过编译器生成asm文件和obj目标文件。
 - 只能用汇编命令对BIOS的显卡设置，而C语言不能设置。所以obj文件头部必须使用汇编语言
-- 最后把上述汇编命令利用nasm编译器编译成bin文件，然后copy和C语言生成的obj文件结合起来
+- 把上述汇编命令利用nasm编译器编译成obj文件，然后和C语言生成的obj文件链接在一起
+- 最后利用nasm编译器编译生成ipl.bin文件.利用copy命令简单的把C和汇编链接的sys文件和ipl.bin结合起来
 - 保存显卡的显示信息在内存中。如这个repo代码[保存在地址0x0ff0-0ffa中](https://github.com/Liu-Jing-Jing/markOS/blob/master/asmhead.asm)
 - 另外在C语言中可以利用指针指向显存的地址。来修改其内容。
 - int i = 0xa0000; char * p = i; *p = 颜色代码(显存的起始地址由下图可知)
