@@ -367,7 +367,7 @@
 </thead>
 <tbody>
 	<tr>
-	<td scope="row">2014-07-7</td>
+	<td scope="row">2014-06-17</td>
     <td><ul class="list-bullet">
 		<li><p>
 			发布新的文档用以详述Swift - 苹果公司针对iOS和OS X应用的全新开发语言
